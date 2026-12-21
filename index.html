@@ -361,7 +361,7 @@ body.portal .gbus{display:none}
   </nav>
 
   <main id="view"><div class="loading">Cargando información…</div></main>
-  <footer class="sg-pie"><a href="https://skynetgenesis.com" target="_blank" rel="noopener"><svg class="sg-ico" width="18" height="18" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect x="4" y="4" width="192" height="192" rx="46" fill="#1E3A4C"/><g stroke="#FFFFFF" stroke-linecap="round"><polygon points="100,42 150.2,71 150.2,129 100,158 49.8,129 49.8,71" fill="none" stroke-opacity=".35" stroke-width="4"/><path d="M100 100L100 42M100 100L150.2 71M100 100L150.2 129M100 100L100 158M100 100L49.8 129M100 100L49.8 71" stroke-width="6"/></g><g fill="#FFFFFF"><circle cx="150.2" cy="71" r="10"/><circle cx="150.2" cy="129" r="10"/><circle cx="100" cy="158" r="10"/><circle cx="49.8" cy="129" r="10"/><circle cx="49.8" cy="71" r="10"/></g><circle cx="100" cy="42" r="13" fill="#E0A21A"/><circle cx="100" cy="100" r="20" fill="#E0A21A"/></svg><span>AcademIA ETDH · una aplicación de <b>SkyNet Genesis</b></span></a><span>· <a href="mailto:contacto@skynetgenesis.com">contacto@skynetgenesis.com</a> · <a href="https://wa.me/573044375758" target="_blank" rel="noopener">WhatsApp 304 437 5758</a></span></footer>
+  <footer class="sg-pie"><a href="https://skynetgenesis.com" target="_blank" rel="noopener"><svg class="sg-ico" width="18" height="18" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect x="4" y="4" width="192" height="192" rx="46" fill="#1E3A4C"/><g stroke="#FFFFFF" stroke-linecap="round"><polygon points="100,42 150.2,71 150.2,129 100,158 49.8,129 49.8,71" fill="none" stroke-opacity=".35" stroke-width="4"/><path d="M100 100L100 42M100 100L150.2 71M100 100L150.2 129M100 100L100 158M100 100L49.8 129M100 100L49.8 71" stroke-width="6"/></g><g fill="#FFFFFF"><circle cx="150.2" cy="71" r="10"/><circle cx="150.2" cy="129" r="10"/><circle cx="100" cy="158" r="10"/><circle cx="49.8" cy="129" r="10"/><circle cx="49.8" cy="71" r="10"/></g><circle cx="100" cy="42" r="13" fill="#E0A21A"/><circle cx="100" cy="100" r="20" fill="#E0A21A"/></svg><span>AcademIA ETDH · una aplicación de <b>SkyNet Genesis</b></span></a><span>· <a href="mailto:soporte@skynetgenesis.com">soporte@skynetgenesis.com</a> · <a href="https://wa.me/573044375758" target="_blank" rel="noopener">WhatsApp 304 437 5758</a></span></footer>
 </div>
 
 <dialog id="dlg"></dialog>
@@ -1648,7 +1648,7 @@ function integracionesHtml(){
       <p style="flex-basis:100%;margin:4px 0 0" class="who">Ejemplo: día 5 y 1 cuota = quien no haya pagado el mes, queda bloqueado al terminar el día 5. Cuidado con el espacio del servidor: en el campus suba videos a YouTube (ocultos) y documentos pesados a Google Drive, y ponga solo el enlace.</p>
       ${DEMO ? '' : '<button class="btn sm" type="button" id="moProbar">Probar conexión</button><button class="btn sm" type="button" id="moVer">Ver a quién se suspendería</button>'}
       <div id="moInfo" style="flex-basis:100%;font-size:13px;color:var(--muted)"></div></section>`
-    : `<section><h4>Campus virtual (plataforma académica Moodle)</h4><p>Es un servicio adicional, aparte del plan: se instala un campus virtual propio para la institución (cursos virtuales) que además bloquea y reactiva a los estudiantes según sus pagos. Tiene un costo mensual adicional según el número de estudiantes. Si le interesa, escríbanos a contacto@skynetgenesis.com o al WhatsApp 304 437 5758.</p></section>`}
+    : `<section><h4>Campus virtual (plataforma académica Moodle)</h4><p>Es un servicio adicional, aparte del plan: se instala un campus virtual propio para la institución (cursos virtuales) que además bloquea y reactiva a los estudiantes según sus pagos. Tiene un costo mensual adicional según el número de estudiantes. Si le interesa, escríbanos a soporte@skynetgenesis.com o al WhatsApp 304 437 5758.</p></section>`}
     <section><h4>Recordatorio antes de vencer</h4>
       <label class="chk" style="flex-direction:row;color:var(--ink)"><input type="checkbox" id="coRec" ${co.recordatorio?'checked':''}> Avisar a los estudiantes al día que se acerca la próxima cuota</label>
       <label>Días antes del 1 de cada mes<input class="field" id="coDA" inputmode="numeric" value="${esc(co.diasAntes||3)}" style="width:70px"></label></section>`;
@@ -3300,7 +3300,7 @@ function cobroTexto(d){
 }
 
 /* Marca SkyNet Genesis en todos los documentos generados (directiva de skynetgenesis.com) */
-const SKYNET = { nombre:'SkyNet Genesis', correo:'contacto@skynetgenesis.com', wa:'304 437 5758', waLink:'https://wa.me/573044375758' };
+const SKYNET = { nombre:'SkyNet Genesis', correo:'soporte@skynetgenesis.com', wa:'304 437 5758', waLink:'https://wa.me/573044375758' };
 const SKYNET_TXT = `Generado con AcademIA ETDH · ${SKYNET.nombre} · ${SKYNET.correo} · WhatsApp ${SKYNET.wa}`;
 function marcarPdf(doc){
   if (!doc || doc.__skynet) return; doc.__skynet = true;
